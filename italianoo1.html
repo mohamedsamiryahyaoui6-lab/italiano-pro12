@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تعلم الإيطالية | Italiano Pro</title>
+  <style>
+    :root {
+      --primary: #0f766e;
+      --secondary: #134e4a;
+      --accent: #f59e0b;
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --card: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+
+    nav {
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      padding: 15px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      color: var(--primary);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: var(--secondary);
+    }
+
+    .card p {
+      font-size: 0.95rem;
+    }
+
+    .lesson {
+      background: linear-gradient(135deg, #ecfeff, #f0fdfa);
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 25px;
+    }
+
+    .lesson h3 {
+      color: var(--secondary);
+      margin-bottom: 10px;
+    }
+
+    .lesson span {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--accent);
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      border-radius: 24px;
+    }
+
+    .cta h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .cta button {
+      background: white;
+      color: var(--primary);
+      border: none;
+      padding: 14px 30px;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .cta button:hover {
+      background: var(--accent);
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 60px;
+      color: #475569;
+      font-size: 0.9rem;
+    }
+    /* تحسين للموبايل */
+@media (max-width: 768px) {
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
+
+  section {
+    padding: 40px 15px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .lesson {
+    padding: 20px;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 8px;
+    font-size: 1rem;
+  }
+
+  .cta h2 {
+    font-size: 1.6rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Italiano Pro</h1>
+    <p>تعلم اللغة الإيطالية من الصفر إلى الاحتراف بأسلوب بسيط واحترافي</p>
+  </header>
+
+  <nav>
+    <a href="#about">عن الموقع</a>
+    <a href="#levels">المستويات</a>
+    <a href="#lessons">الدروس</a>
+    <a href="#contact">ابدأ الآن</a>
+  </nav>
+
+  <section id="about">
+    <div class="section-title">
+      <h2>لماذا تتعلم الإيطالية معنا؟</h2>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>منهج واضح</h3>
+        <p>دروس مرتبة من الأساسيات حتى المحادثة المتقدمة بدون تعقيد.</p>
+      </div>
+      <div class="card">
+        <h3>أمثلة عملية</h3>
+        <p>كلمات وجمل مستعملة في الحياة اليومية مع نطقها.</p>
+      </div>
+      <div class="card">
+        <h3>تعلم ذاتي</h3>
+        <p>تعلم في أي وقت ومن أي مكان حسب سرعتك الخاصة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="levels">
+    <div class="section-title">
+      <h2>مستويات التعلم</h2>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>المستوى المبتدئ</h3>
+        <p>الحروف، النطق، التحيات، والجمل الأساسية.</p>
+      </div>
+      <div class="card">
+        <h3>المستوى المتوسط</h3>
+        <p>القواعد، تصريف الأفعال، وبناء الجمل.</p>
+      </div>
+      <div class="card">
+        <h3>المستوى المتقدم</h3>
+        <p>محادثات، تعبير كتابي، وفهم النصوص.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="lessons">
+    <div class="section-title">
+      <h2>الدروس الشاملة</h2>
+    </div>
+
+    <div class="lesson">
+      <h3>🔢 الأرقام</h3>
+      <p>Uno = واحد<br>Due = اثنان<br>Tre = ثلاثة<br>Dieci = عشرة</p>
+      <span>مبتدئ</span>
+    </div>
+
+    <div class="lesson">
+      <h3>📅 أيام الأسبوع</h3>
+      <p>Lunedì = الإثنين<br>Martedì = الثلاثاء<br>Domenica = الأحد</p>
+      <span>مبتدئ</span>
+    </div>
+
+    <div class="lesson">
+      <h3>🧠 الأفعال الأساسية</h3>
+      <p>Essere = يكون<br>Avere = يملك<br>Andare = يذهب</p>
+      <span>مبتدئ</span>
+    </div>
+
+    <div class="lesson">
+      <h3>💬 محادثة بسيطة</h3>
+      <p>
+        A: Ciao, come stai? = مرحبًا كيف حالك؟<br>
+        B: Sto bene, grazie = أنا بخير شكرًا
+      </p>
+      <span>متوسط</span>
+    </div>
+
+    <div class="lesson">
+      <h3>📘 قاعدة لغوية</h3>
+      <p>في الإيطالية، الصفة تأتي غالبًا بعد الاسم:<br>
+      Ragazzo bravo = ولد طيب</p>
+      <span>متوسط</span>
+    </div>
+
+    <div class="lesson">
+      <h3>🧪 اختبار سريع</h3>
+      <p>ما معنى كلمة <strong>Grazie</strong>؟<br>✔️ تعني: شكرًا</p>
+      <span>اختبار</span>
+    </div>
+
+    <div class="lesson">
+      <h3>🌟 كلمة اليوم</h3>
+      <p>Amicizia = صداقة<br>كلمة جميلة تُستعمل كثيرًا في الحياة اليومية</p>
+      <span>يومي</span>
+    </div>
+  </section>
+
+  <section id="audio">
+    <div class="section-title">
+      <h2>🔊 تعلّم بالنطق</h2>
+    </div>
+
+    <div class="lesson">
+      <h3>Ciao</h3>
+      <p>تعني: مرحبًا / وداعًا</p>
+      <audio controls>
+        <source src="audio/ciao.mp3" type="audio/mpeg">
+        متصفحك لا يدعم الصوت
+      </audio>
+      <span>نطق</span>
+    </div>
+
+    <div class="lesson">
+      <h3>Grazie</h3>
+      <p>تعني: شكرًا</p>
+      <audio controls>
+        <source src="audio/grazie.mp3" type="audio/mpeg">
+        متصفحك لا يدعم الصوت
+      </audio>
+      <span>نطق</span>
+    </div>
+      <button onclick="speakItalian('Ciao')">🔊 استمع للنطق</button>
+    <button onclick="speakItalian('Grazie')">🔊 استمع للنطق</button>
+  </section>
+
+  <section id="extra-lessons">
+    <div class="section-title">
+      <h2>دروس إضافية</h2>
+    </div>
+
+    <div class="lesson">
+      <h3>📆 الشهور</h3>
+      <p>Gennaio = جانفي<br>Febbraio = فيفري<br>Dicembre = ديسمبر</p>
+      <span>مبتدئ</span>
+    </div>
+
+    <div class="lesson">
+      <h3>🎨 الألوان</h3>
+      <p>Rosso = أحمر<br>Verde = أخضر<br>Blu = أزرق</p>
+      <span>مبتدئ</span>
+    </div>
+
+    <div class="lesson">
+      <h3>🍕 الطعام</h3>
+      <p>Pizza = بيتزا<br>Pasta = معكرونة<br>Pane = خبز</p>
+      <span>مبتدئ</span>
+    </div>
+
+    <div class="lesson">
+      <h3>✈️ السفر</h3>
+      <p>Dove è l’aeroporto? = أين المطار؟<br>Quanto costa? = كم السعر؟</p>
+      <button onclick="speakItalian('Dove è l’aeroporto')">🔊 نطق</button>
+      <button onclick="speakItalian('Quanto costa')">🔊 نطق</button>
+      <span>متوسط</span>
+    </div>
+
+    <div class="lesson">
+      <h3>🏫 المدرسة</h3>
+      <p>Scuola = مدرسة<br>Libro = كتاب<br>Insegnante = معلم</p>
+      <button onclick="speakItalian('Scuola')">🔊</button>
+      <button onclick="speakItalian('Libro')">🔊</button>
+      <button onclick="speakItalian('Insegnante')">🔊</button>
+      <span>مبتدئ</span>
+    </div>
+
+    <div class="lesson">
+      <h3>🏠 في المنزل</h3>
+      <p>Casa = منزل<br>Camera = غرفة<br>Cucina = مطبخ</p>
+      <button onclick="speakItalian('Casa')">🔊</button>
+      <button onclick="speakItalian('Camera')">🔊</button>
+      <button onclick="speakItalian('Cucina')">🔊</button>
+      <span>مبتدئ</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="cta">
+      <h2>ابدأ رحلتك في تعلم الإيطالية اليوم 🇮🇹</h2>
+      <p>سجل الآن وطور لغتك خطوة بخطوة</p>
+      <br />
+      <button>ابدأ التعلم</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 — صنع من قبل <strong>سمير</strong> لأجل <strong>رنيم</strong> 💙 | جميع الحقوق محفوظة
+  </footer>
+  <script>
+function speakItalian(text) {
+  const msg = new SpeechSynthesisUtterance(text);
+  msg.lang = "it-IT";
+  msg.rate = 0.9; // سرعة مناسبة للتعلم
+  speechSynthesis.speak(msg);
+}
+</script>
+
+
+</body>
+</html>
